@@ -1,6 +1,4 @@
-# Problem_Solving
-
-# C++ Problem Solving – Level
+# C++ Problem Solving
 
 ## About This Repository
 
