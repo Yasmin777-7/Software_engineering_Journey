@@ -42,9 +42,9 @@ int main()
 	PrintMatrix(Matrix1, 3, 3);
 
 	if(IsScalarMatrix(Matrix1,3,3))
-		cout << "\nYes: both martices are typical. " << endl;
+		cout << "\nYes: both martices are Scalar. " << endl;
 	else
-		cout << "\nNo: martices are NOT typical. " << endl;
+		cout << "\nNo: martices are NOT Scalar. " << endl;
 
 	system("pause>0");
 }
